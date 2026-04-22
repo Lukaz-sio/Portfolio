@@ -53,7 +53,9 @@ const STAGES_COMPETENCES = {
 const PROJETS_COMPETENCES = {
   'egnaro': ['patrimoine', 'presence', 'projet', 'utilisateurs', 'developpement'],
   'geltram': ['patrimoine', 'incidents', 'projet', 'utilisateurs', 'developpement'],
-  'gsb': ['patrimoine', 'presence', 'incidents', 'projet', 'utilisateurs', 'developpement']
+  'gsb': ['patrimoine', 'presence', 'incidents', 'projet', 'utilisateurs', 'developpement'],
+  'virtualisation-ha': ['patrimoine', 'incidents', 'developpement'],
+  'securite-vlan': ['patrimoine', 'incidents', 'developpement']
 };
 
 const CERTIFICATIONS_COMPETENCES = {
@@ -223,13 +225,116 @@ function displayCompetencesWithExplain() {
   sidebar.insertBefore(topWrapper, sidebar.firstChild);
 }
 
+// Fonction pour remplacer la section "Compétences visées" par les pastilles (pages détails avec .project-detail-sidebar)
+function replaceSidebarCompetences() {
+  const pageTitle = document.querySelector('h1')?.textContent || '';
+  let resourceId = null;
+
+  // Déterminer l'ID du projet/stage basé sur le titre
+  if (pageTitle.includes('LTC Lannion (2/2)')) resourceId = 'stage-ltc-2';
+  else if (pageTitle.includes('LTC Lannion (1/2)')) resourceId = 'stage-ltc-1';
+  else if (pageTitle.includes('EGNARO')) resourceId = 'egnaro';
+  else if (pageTitle.includes('GELTRAM')) resourceId = 'geltram';
+  else if (pageTitle.includes('GSB')) resourceId = 'gsb';
+
+  if (!resourceId) return;
+
+  // Obtenir les compétences appropriées
+  const competenceKeys = STAGES_COMPETENCES[resourceId] || PROJETS_COMPETENCES[resourceId];
+  if (!competenceKeys) return;
+
+  // Trouver la section "Compétences visées"
+  const sidebar = document.querySelector('.project-detail-sidebar');
+  if (!sidebar) return;
+
+  const headings = sidebar.querySelectorAll('h3');
+  let competencesHeading = null;
+
+  for (let h3 of headings) {
+    if (h3.textContent.trim().includes('Compétences visées')) {
+      competencesHeading = h3;
+      break;
+    }
+  }
+
+  if (!competencesHeading) return;
+
+  // Récupérer la liste ul suivante
+  let nextUl = competencesHeading.nextElementSibling;
+  if (!nextUl || nextUl.tagName !== 'UL') return;
+
+  // Créer le HTML des pastilles
+  const pillsHTML = `<div class="competences-pills" style="margin-top: 10px;">
+    ${competenceKeys.map(key => {
+      const comp = COMPETENCES[key];
+      if (!comp) return '';
+      return `<span class="pill pill-${key}" title="${comp.nom}" style="background-color: ${comp.bg}; border-color: ${comp.border}; color: ${comp.couleur}; font-size: 0.8rem; padding: 4px 8px;">
+        ${comp.display}
+      </span>`;
+    }).join('')}
+  </div>`;
+
+  // Remplacer la liste ul par les pastilles
+  nextUl.outerHTML = pillsHTML;
+}
+
+// Fonction pour remplacer la section "Compétences visées" par les pastilles (pages détails avec structure .card/.grid)
+function replaceCardCompetences() {
+  const pageTitle = document.querySelector('h2')?.textContent || '';
+  let resourceId = null;
+
+  // Déterminer l'ID du projet basé sur le titre
+  if (pageTitle.includes('Virtualisation')) resourceId = 'virtualisation-ha';
+  else if (pageTitle.includes('Sécurité') && pageTitle.includes('VLAN')) resourceId = 'securite-vlan';
+
+  if (!resourceId) return;
+
+  // Obtenir les compétences appropriées
+  const competenceKeys = PROJETS_COMPETENCES[resourceId];
+  if (!competenceKeys) return;
+
+  // Trouver l'article .card contenant "Compétences visées"
+  const cards = document.querySelectorAll('.card');
+  let competencesCard = null;
+
+  for (let card of cards) {
+    const h3 = card.querySelector('h3');
+    if (h3 && h3.textContent.trim().includes('Compétences visées')) {
+      competencesCard = card;
+      break;
+    }
+  }
+
+  if (!competencesCard) return;
+
+  // Récupérer la liste ul
+  const ul = competencesCard.querySelector('ul');
+  if (!ul) return;
+
+  // Créer le HTML des pastilles
+  const pillsHTML = `<div class="competences-pills" style="margin-top: 10px;">
+    ${competenceKeys.map(key => {
+      const comp = COMPETENCES[key];
+      if (!comp) return '';
+      return `<span class="pill pill-${key}" title="${comp.nom}" style="background-color: ${comp.bg}; border-color: ${comp.border}; color: ${comp.couleur}; font-size: 0.8rem; padding: 4px 8px;">
+        ${comp.display}
+      </span>`;
+    }).join('')}
+  </div>`;
+
+  // Remplacer la liste ul par les pastilles
+  ul.outerHTML = pillsHTML;
+}
+
 // Exécuter au chargement
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', () => {
     injectCompetences();
-    displayCompetencesWithExplain();
+    replaceSidebarCompetences();
+    replaceCardCompetences();
   });
 } else {
   injectCompetences();
-  displayCompetencesWithExplain();
+  replaceSidebarCompetences();
+  replaceCardCompetences();
 }
