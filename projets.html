@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets — Portfolio BTS SIO SISR</title>
+  <meta name="description" content="Portfolio BTS SIO SISR — Projets, stages, certifications, CV et lettre.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="header">
+    <div class="container nav">
+      <button id="menu-toggle" class="menu-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="competences.html">Compétences</a>
+        <a href="projets.html" class="active">Projets</a>
+        <a href="stages.html">Stages</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="cv.html">CV</a>
+        <a href="grille-evaluation.html">Grille d'évaluation</a>
+        <a href="https://lkhadri-doc.loansisr.fr/" target="_blank" rel="noopener" class="btn tiny primary btn-docs">DOCS</a>
+        <a href="https://lkhadri-veille.loansisr.fr/" target="_blank" rel="noopener" class="btn tiny primary btn-docs">VEILLE</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>Projets</h1>
+        <p class="lead">Mes projets techniques (scripts, infra, sécurité, automatisation).</p>
+        <div id="projetsList" class="project-showcase">
+
+          <!-- AP EGNARO -->
+          <article class="project-card" data-project-id="egnaro">
+            <div class="project-schema">
+              <img src="assets/img/logo egnaro.png" alt="Logo EGNARO">
+            </div>
+            <div class="project-details">
+              <div class="project-year">2024 - 2025 · Atelier Professionnel</div>
+              <h2>AP EGNARO</h2>
+              <p class="project-desc">Développement d'un script Python pour analyser des trames réseau et répondre aux exigences d'un cahier des charges fonctionnel. Ce projet met en avant l'automatisation et l'analyse de données réseaux via la programmation.</p>
+              <div class="project-tags">
+                <span class="badge">Python</span><span class="badge">Scripting</span><span class="badge">Analyse Réseau</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn primary" href="details/projet-egnaro.html">Voir plus de détails</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AP GELTRAM -->
+          <article class="project-card reverse" data-project-id="geltram">
+            <div class="project-schema">
+              <img src="assets/img/logo-geltram.png" alt="Logo GELTRAM">
+            </div>
+            <div class="project-details">
+              <div class="project-year">2024 - 2025 · Atelier Professionnel</div>
+              <h2>AP GELTRAM</h2>
+              <p class="project-desc">Mise en place d'une solution complète de gestion de parc et de ticketing avec GLPI et OCS Inventory pour l'entreprise GELTRAM. Optimisation du cycle de vie du matériel et de l'assistance utilisateur avec remontée automatique des données.</p>
+              <div class="project-tags">
+                <span class="badge">GLPI</span><span class="badge">OCS Inventory</span><span class="badge">Ticketing</span><span class="badge">Gestion de parc</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn primary" href="details/projet-geltram.html">Voir plus de détails</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AP GSB -->
+          <article class="project-card" data-project-id="gsb">
+            <div class="project-schema">
+              <img src="assets/img/gsb.png" alt="Logo GSB" style="width: 100%;">
+            </div>
+            <div class="project-details">
+              <div class="project-year">2025 - 2026 · Atelier Professionnel</div>
+              <h2>AP GSB</h2>
+              <p class="project-desc">Déploiement et sécurisation de l'infrastructure réseau et système pour le laboratoire GSB. Ce projet structurant inclut la mise en place d'une architecture multi-VLAN, de la haute disponibilité (HA), la configuration de pare-feu et une supervision complète.</p>
+              <div class="project-tags">
+                <span class="badge">VMware</span><span class="badge">Stormshield</span><span class="badge">OPNsense</span><span class="badge">HA</span><span class="badge">VLAN</span><span class="badge">Monitoring</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn primary" href="details/projet-gsb.html">Voir plus de détails</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container foot">
+      <div class="footer-socials">
+        <a href="https://github.com/Lukaz-sio" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lukaz-khadri-21a2253b9" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zm7.5 0h3.8v2H12c.53-1 1.82-2.5 4.2-2.5 4.49 0 5.3 3 5.3 6.9V23h-4v-6.9c0 -1.64-.03-3.75-2.3-3.75-2.3 0-2.65 1.79-2.65 3.64V23h-4V8.5z"/></svg>
+        </a>
+        <a href="mailto:lukaz.khadri@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="transform: translateY(2px)"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span class="footer-email">lukaz.khadri@gmail.com</span>
+        </a>
+      </div>
+      <div class="footer-right">
+        <a class="btn-top" href="#top" aria-label="Remonter en haut">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="competences-config.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
+

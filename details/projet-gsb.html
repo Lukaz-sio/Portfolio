@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projet — AP GSB — Détail</title>
+  <meta name="description" content="Projet — AP GSB — Détail du projet/élément du portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body id="top">
+  <header class="header">
+    <div class="container nav">
+      <nav class="nav-links">
+        <a href="../index.html">Accueil</a>
+        <a href="../parcours.html">Parcours</a>
+        <a href="../competences.html">Compétences</a>
+        <a href="../projets.html">Projets</a>
+        <a href="../stages.html">Stages</a>
+        <a href="../certifications.html">Certifications</a>
+        <a href="../cv.html">CV</a>
+        <a href="../grille-evaluation.html">Grille d'évaluation</a>
+        <a href="https://lkhadri-doc.loansisr.fr/" target="_blank" rel="noopener" class="btn tiny primary btn-docs">DOCS</a>
+        <a href="https://lkhadri-veille.loansisr.fr/" target="_blank" rel="noopener" class="btn tiny primary btn-docs">VEILLE</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <a class="btn tiny ghost" href="javascript:history.back()">← Retour</a>
+        
+        <div class="project-detail-hero">
+          <h1>AP GSB</h1>
+          <div class="meta">2025 - 2026 · Atelier Professionnel</div>
+        </div>
+        <div class="project-detail-content">
+          <div class="project-detail-main">
+            <h2>À propos de ce projet</h2>
+            <p>Dans le cadre des ateliers professionnels structurants des semestres 3 et 4, il m'a été confié la refonte, le déploiement et la sécurisation de l'infrastructure d'un laboratoire pharmaceutique fictif : Galaxy-Swiss Bourdin (GSB). L'objectif principal était de concevoir une architecture réseau robuste, segmentée et hautement disponible, hébergée sur un hyperviseur VMware ESXi distant.</p>
+            <p>Le projet a été mené de manière itérative, en intégrant d'abord la segmentation du réseau local via de multiples VLANs, puis en renforçant la sécurité avec une défense en profondeur : double pare-feu, multiples DMZ, et supervision centralisée avec analyse de journaux.</p>
+            
+            <h3>Missions Principales et Évolutions</h3>
+            <ul>
+              <li><strong>Défense en Profondeur :</strong> Segmentation stricte de l'architecture, avec un double pare-feu (Stormshield et OPNsense) et de multiples DMZ pour isoler les services exposés des serveurs internes. Intégration d'un système IPS pour bloquer le trafic malveillant.</li>
+              <li><strong>Haute Disponibilité & Répartition de Charge :</strong> Mise en œuvre d'un cluster OPNsense actif/passif avec CARP et synchronisation pfsync. Déploiement d'un service de répartition de charges (Load Balancing) sur un cluster de serveurs web sécurisés.</li>
+              <li><strong>Automatisation PowerShell :</strong> Développement de scripts PowerShell pour l'installation rapide de services Windows et l'intégration facilitée d'utilisateurs dans l'Active Directory depuis des fichiers CSV.</li>
+              <li><strong>Supervision & SIEM :</strong> Déploiement d'un serveur de logs centralisé et d'un outil SIEM (Wazuh/Zabbix) pour l'analyse, la corrélation et la visualisation en temps réel de l'état des serveurs et des incidents réseau.</li>
+            </ul>
+            
+            <h3>Réalisations et Bénéfices</h3>
+            <p>L'infrastructure GSB s'impose comme un véritable modèle de sécurité et de redondance. Les pannes matérielles sont absorbées sans coupure de service, l'administration est en grande partie automatisée, et la traçabilité des événements garantit une réactivité optimale lors des audits de sécurité.</p>
+            
+            <h3>Ressources / Preuves</h3>
+            <p>Retrouvez ci-dessous les ressources documentaires détaillant l'architecture et la topologie du projet GSB.</p>
+            <div style="display: flex; gap: 15px; margin-top: 15px; flex-wrap: wrap; align-items: center;">
+              <button class="btn-resource" id="open-pdf-modal">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                Choisir un Cahier des Charges
+              </button>
+            </div>
+          </div>
+          
+          <aside class="project-detail-sidebar">
+            <div style="text-align:center; margin-bottom: 20px; padding: 30px 20px; background: #f1f5f9; border-radius: 16px; display: flex; align-items: center; justify-content: center; min-height: 150px;">
+              <img src="../assets/img/gsb.png" alt="Logo GSB" style="max-width: 180px; max-height: 140px; object-fit: contain;">
+            </div>
+            <button class="btn primary" id="open-detailed-modal" style="width: 100%; margin-bottom: 20px; padding: 1rem; justify-content: center;">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 8px;"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              Voir le schéma
+            </button>
+
+            <h3>Compétences visées</h3>
+            <ul>
+              <li>Défense en Profondeur (Double Pare-feu)</li>
+              <li>Mise en place de la Haute Disponibilité (CARP) et Load Balancing</li>
+              <li>Automatisation et Scripting (PowerShell)</li>
+              <li>Supervision et SIEM</li>
+            </ul>
+            
+            <h3>Outils &amp; Technos</h3>
+            <ul>
+              <li>VMware ESXi</li>
+              <li>Stormshield / OPNsense / IPS</li>
+              <li>Windows Server / Active Directory</li>
+              <li>PowerShell</li>
+              <li>Zabbix, Wazuh SIEM, GLPI</li>
+            </ul>
+          </aside>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container foot">
+      <div class="footer-socials">
+        <a href="https://github.com/Lukaz-sio" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lukaz-khadri-21a2253b9" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zm7.5 0h3.8v2H12c.53-1 1.82-2.5 4.2-2.5 4.49 0 5.3 3 5.3 6.9V23h-4v-6.9c0 -1.64-.03-3.75-2.3-3.75-2.3 0-2.65 1.79-2.65 3.64V23h-4V8.5z"/></svg>
+        </a>
+        <a href="mailto:lukaz.khadri@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="transform: translateY(2px)"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span class="footer-email">lukaz.khadri@gmail.com</span>
+        </a>
+      </div>
+      <div class="footer-right">
+        <a class="btn-top" href="#top" aria-label="Remonter en haut">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de sélection PDF (Cahier des Charges) -->
+  <div id="pdf-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Choisissez un document</h3>
+        <span class="close-modal">&times;</span>
+      </div>
+      <div class="modal-options">
+        <a href="../assets/pdf/AP semestre 3 projet A - DMZ et haute disponibilité.pdf" target="_blank" class="modal-option">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          S3 Projet A - DMZ & HA
+        </a>
+        <a href="../assets/pdf/AP semestre 3 projet B - amélioration de l'infrastructure GSB.pdf" target="_blank" class="modal-option">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          S3 Projet B - Amélioration Infra
+        </a>
+        <a href="../assets/pdf/AP - semestre 4.pdf" target="_blank" class="modal-option">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          Semestre 4 - Final
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Schéma Détaillé (multi-étapes) -->
+  <div id="detailed-modal" class="detailed-modal">
+    <div class="detailed-modal-content">
+      <div class="detailed-modal-header">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <button id="schema-back-btn" style="display:none; background:none; border:none; cursor:pointer; color:var(--brand); padding:0; align-items:center; gap:6px; font-size:0.95rem; font-weight:600;" onclick="showSchemaChoice()">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+            Retour
+          </button>
+          <h3 id="detailed-modal-title">Choisissez un schéma</h3>
+        </div>
+        <span class="close-modal" id="close-detailed">&times;</span>
+      </div>
+
+      <!-- Étape 1 : Choix du schéma -->
+      <div id="schema-choice-step" style="padding: 40px;">
+        <p style="color: var(--muted); margin-bottom: 24px;">Sélectionnez le schéma que vous souhaitez consulter :</p>
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+          <button class="modal-option" style="text-align:left;" onclick="showSchema('../assets/img/ap gsb 1_page-0001.jpg', 'Schéma — Semestre 3A')">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            <div>
+              <strong>Schéma AP GSB – Semestre 3A</strong>
+              <div style="font-size:0.85rem; color:var(--muted); margin-top:4px;">Architecture réseau S3 — défense périmétrique</div>
+            </div>
+          </button>
+          <button class="modal-option" style="text-align:left;" onclick="showSchema('../assets/img/ap gsb 2_page-0001.jpg', 'Schéma — Semestre 3B / S4')">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            <div>
+              <strong>Schéma AP GSB – Semestre 3B / S4</strong>
+              <div style="font-size:0.85rem; color:var(--muted); margin-top:4px;">Architecture haute disponibilité — CARP & Load Balancing</div>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Étape 2 : Affichage du schéma choisi -->
+      <div id="schema-view-step" style="display:none; padding: 20px;">
+        <div class="modal-schema-view" style="height: calc(80vh - 100px); background:#f1f5f9; display:flex; align-items:center; justify-content:center; padding:20px;">
+          <img id="schema-img" src="" alt="Schéma GSB" style="max-width:100%; max-height:100%; object-fit:contain; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.12);">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../script.js" defer></script>
+  <script>
+    const body = document.body;
+
+    // --- Modal PDF (Cahier des Charges) ---
+    const pdfModal = document.getElementById('pdf-modal');
+    const openPdfModalBtn = document.getElementById('open-pdf-modal');
+    const closePdfModalBtn = document.querySelector('#pdf-modal .close-modal');
+
+    if (openPdfModalBtn) {
+      openPdfModalBtn.onclick = () => {
+        pdfModal.classList.add('active');
+        body.classList.add('modal-open');
+      };
+    }
+    if (closePdfModalBtn) {
+      closePdfModalBtn.onclick = () => {
+        pdfModal.classList.remove('active');
+        body.classList.remove('modal-open');
+      };
+    }
+
+    // --- Modal Schéma Détaillé Multi-Étapes ---
+    const detailedModal = document.getElementById('detailed-modal');
+    const openDetailedBtn = document.getElementById('open-detailed-modal');
+    const closeDetailedBtn = document.getElementById('close-detailed');
+    const schemaChoiceStep = document.getElementById('schema-choice-step');
+    const schemaViewStep = document.getElementById('schema-view-step');
+    const schemaBackBtn = document.getElementById('schema-back-btn');
+    const schemaImg = document.getElementById('schema-img');
+    const detailedModalTitle = document.getElementById('detailed-modal-title');
+
+    function showSchemaChoice() {
+      schemaChoiceStep.style.display = 'block';
+      schemaViewStep.style.display = 'none';
+      schemaBackBtn.style.display = 'none';
+      detailedModalTitle.textContent = 'Choisissez un schéma';
+      schemaImg.src = '';
+    }
+
+    function showSchema(imgUrl, title) {
+      schemaChoiceStep.style.display = 'none';
+      schemaViewStep.style.display = 'block';
+      schemaBackBtn.style.display = 'flex';
+      detailedModalTitle.textContent = title;
+      schemaImg.src = imgUrl;
+    }
+
+    if (openDetailedBtn) {
+      openDetailedBtn.onclick = () => {
+        showSchemaChoice();
+        detailedModal.classList.add('active');
+        body.classList.add('modal-open');
+      };
+    }
+
+    if (closeDetailedBtn) {
+      closeDetailedBtn.onclick = () => {
+        detailedModal.classList.remove('active');
+        body.classList.remove('modal-open');
+        schemaImg.src = '';
+      };
+    }
+
+    // Fermeture universelle au clic sur le fond
+    window.onclick = (event) => {
+      if (event.target === pdfModal) {
+        pdfModal.classList.remove('active');
+        body.classList.remove('modal-open');
+      }
+      if (event.target === detailedModal) {
+        detailedModal.classList.remove('active');
+        body.classList.remove('modal-open');
+        schemaImg.src = '';
+      }
+    };
+  </script>
+</body>
+</html>

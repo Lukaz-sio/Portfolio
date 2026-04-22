@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projet — AP GELTRAM — Détail</title>
+  <meta name="description" content="Projet — AP GELTRAM — Détail du projet/élément du portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body id="top">
+  <header class="header">
+    <div class="container nav">
+      <nav class="nav-links">
+        <a href="../index.html">Accueil</a>
+        <a href="../parcours.html">Parcours</a>
+        <a href="../competences.html">Compétences</a>
+        <a href="../projets.html">Projets</a>
+        <a href="../stages.html">Stages</a>
+        <a href="../certifications.html">Certifications</a>
+        <a href="../cv.html">CV</a>
+        <a href="../grille-evaluation.html">Grille d'évaluation</a>
+        <a href="https://lkhadri-doc.loansisr.fr/" target="_blank" rel="noopener"
+          class="btn tiny primary btn-docs">DOCS</a>
+        <a href="https://lkhadri-veille.loansisr.fr/" target="_blank" rel="noopener"
+          class="btn tiny primary btn-docs">VEILLE</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <a class="btn tiny ghost" href="javascript:history.back()">← Retour</a>
+
+        <div class="project-detail-hero">
+          <h1>AP GELTRAM</h1>
+          <div class="meta">2024 - 2025 · Atelier Professionnel</div>
+        </div>
+
+        <div class="project-detail-content">
+          <div class="project-detail-main">
+            <h2>À propos de ce projet</h2>
+            <p>Le projet <strong>AP GELTRAM</strong> consistait à moderniser et sécuriser intégralement l'infrastructure
+              informatique de Geltram, une entreprise spécialisée dans la fourniture de matériaux de construction.
+              L'objectif était de structurer le réseau, centraliser la gestion des utilisateurs et mettre en place des
+              solutions d'assistance et de supervision technique.</p>
+
+            <h3>Missions Principales</h3>
+            <ul>
+              <li><strong>Réseau et Sécurité :</strong> Segmentation de l'architecture en 5 VLANs distincts (Admin,
+                Commerciaux, Production, Serveurs, Sauvegarde) et création d'une DMZ. Sécurisation périmétrique assurée
+                par un pare-feu pfSense couplé à un IDS (Snort) et un Honey Pot.</li>
+              <li><strong>Services d'Infrastructure :</strong> Déploiement d'un annuaire Active Directory pour
+                centraliser les identités et politiques d'accès. Mise en place de rôles essentiels : DHCP, DNS et
+                serveur de déploiement (FOG) pour le clonage de postes.</li>
+              <li><strong>Gestion de Parc et ITSM :</strong> Installation couplée de GLPI et OCS Inventory pour assurer
+                la remontée automatique de l'inventaire matériel/logiciel et gérer le support utilisateur technique
+                (Ticketing).</li>
+              <li><strong>Disponibilité :</strong> Implémentation d'un serveur de sauvegarde Proxmox, de serveurs de
+                fichiers en lecture/écriture stricts par service, et d'un serveur WSUS pour centraliser les mises à
+                jour.</li>
+            </ul>
+
+            <h3>Réalisations et Bénéfices</h3>
+            <p>Cette refonte systémique a doté Geltram d'une infrastructure moderne, favorisant la productivité interne
+              et garantissant la sécurité des données applicatives et métiers (politiques de sauvegarde et filtrage
+              strict des réseaux).</p>
+
+            <h3>Ressources / Preuves</h3>
+            <p>Retrouvez ci-dessous le cahier des charges détaillé de la mission Geltram.</p>
+            <div style="display: flex; gap: 15px; margin-top: 15px; flex-wrap: wrap; align-items: center;">
+              <a href="../assets/pdf/sujet PPE2.pdf" target="_blank" class="btn-resource">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+                Ouvrir PDF Cahier des Charges
+              </a>
+            </div>
+          </div>
+
+          <aside class="project-detail-sidebar">
+            <div
+              style="text-align:center; margin-bottom: 20px; padding: 30px 20px; background: #f1f5f9; border-radius: 16px; display: flex; align-items: center; justify-content: center; min-height: 150px;">
+              <img src="../assets/img/logo-geltram.png" alt="Logo GELTRAM"
+                style="max-width: 180px; max-height: 140px; object-fit: contain;">
+            </div>
+            <button class="btn primary" id="open-detailed-modal"
+              style="width: 100%; margin-bottom: 20px; padding: 1rem; justify-content: center;">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                style="margin-right: 8px;">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+              </svg>
+              Voir le schéma
+            </button>
+
+            <h3>Compétences visées</h3>
+            <ul>
+              <li>Administration de domaine (AD, DNS)</li>
+              <li>Sécurité et Segmentation (VLAN, pfSense)</li>
+              <li>Gestion de parc (GLPI / OCS)</li>
+            </ul>
+
+            <h3>Outils & Technos</h3>
+            <ul>
+              <li>Windows Server / Active Directory</li>
+              <li>pfSense / Snort / FOG</li>
+              <li>GLPI / OCS Inventory / Proxmox</li>
+            </ul>
+
+            <h3>Contenu & Modules</h3>
+            <ul>
+              <li>Architecture LAN/WAN/DMZ</li>
+              <li>Gestion des incidents</li>
+              <li>Politiques de sauvegarde (WSUS)</li>
+            </ul>
+          </aside>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container foot">
+      <div class="footer-socials">
+        <a href="https://github.com/Lukaz-sio" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path
+              d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lukaz-khadri-21a2253b9" target="_blank" rel="noopener"
+          aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path
+              d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zm7.5 0h3.8v2H12c.53-1 1.82-2.5 4.2-2.5 4.49 0 5.3 3 5.3 6.9V23h-4v-6.9c0 -1.64-.03-3.75-2.3-3.75-2.3 0-2.65 1.79-2.65 3.64V23h-4V8.5z" />
+          </svg>
+        </a>
+        <a href="mailto:lukaz.khadri@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="transform: translateY(2px)">
+            <path
+              d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
+          <span class="footer-email">lukaz.khadri@gmail.com</span>
+        </a>
+      </div>
+      <div class="footer-right">
+        <a class="btn-top" href="#top" aria-label="Remonter en haut">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="../script.js" defer></script>
+
+  <!-- Modal Schéma Détaillé -->
+  <div id="detailed-modal" class="detailed-modal">
+    <div class="detailed-modal-content">
+      <div class="detailed-modal-header">
+        <h3>Schéma Détaillé — Geltram</h3>
+        <span class="close-modal" id="close-detailed">&times;</span>
+      </div>
+      <div style="padding: 20px;">
+        <div class="modal-schema-view" style="height: calc(80vh - 100px);">
+          <img src="../assets/img/ap geltram.png" alt="Schéma Geltram" style="width:100%; height:100%; object-fit:contain; border-radius:12px;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Visionneuse d'image (modale pour le zoom) -->
+  <div id="image-viewer-modal" class="image-viewer" style="display: none;">
+    <span class="close-viewer">&times;</span>
+    <img class="image-viewer-content" id="zoomed-image">
+  </div>
+
+  <script>
+    // Script pour la visionneuse d'image individuelle (zoom)
+    const imageViewer = document.getElementById('image-viewer-modal');
+    const zoomedImage = document.getElementById('zoomed-image');
+    const allZoomableImages = document.querySelectorAll('.zoomable-image');
+    const closeViewerBtn = document.querySelector('.close-viewer');
+
+    allZoomableImages.forEach(img => {
+      img.addEventListener('click', () => {
+        imageViewer.style.display = 'flex';
+        zoomedImage.src = img.src;
+        if (img.style.transform) {
+          zoomedImage.style.transform = img.style.transform;
+        } else {
+          zoomedImage.style.transform = 'none';
+        }
+        document.body.classList.add('modal-open');
+      });
+    });
+
+    const closeViewer = () => {
+      imageViewer.style.display = 'none';
+      document.body.classList.remove('modal-open');
+    }
+
+    closeViewerBtn.onclick = closeViewer;
+    imageViewer.onclick = (event) => { if (event.target === imageViewer) closeViewer(); };
+  </script>
+  <script>
+    const body = document.body;
+    const detailedModal = document.getElementById('detailed-modal');
+    const openDetailedBtn = document.getElementById('open-detailed-modal');
+    const closeDetailedBtn = document.getElementById('close-detailed');
+
+    if (openDetailedBtn) {
+      openDetailedBtn.onclick = () => {
+        detailedModal.classList.add('active');
+        body.classList.add('modal-open');
+      };
+    }
+
+    if (closeDetailedBtn) {
+      closeDetailedBtn.onclick = () => {
+        detailedModal.classList.remove('active');
+        body.classList.remove('modal-open');
+      };
+    }
+
+    window.onclick = (event) => {
+      if (event.target === detailedModal) {
+        detailedModal.classList.remove('active');
+        body.classList.remove('modal-open');
+      }
+    };
+  </script>
+</body>
+
+</html>
